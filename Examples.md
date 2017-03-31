@@ -1,5 +1,3 @@
-### CaffeineMC Examples
-
 #### javascript.caf
 ```javascript
 |JavaScript

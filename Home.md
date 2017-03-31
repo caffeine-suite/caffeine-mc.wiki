@@ -5,7 +5,7 @@ With CaffeineMC, any language can change *arbitrarily* without breaking existing
 
 ### Compatibility
 
-Caffeine-MC can work with any to-JavaScript compiler. It works with plain JavaScript, [CaffeineScript](http://coffeescript.org/) and [CaffeineScript](https://github.com/shanebdavis/caffeine-script) out of the box. An example below shows how easy it is to adapt to other compilers or transpilers like [Babel](https://babeljs.io/).
+Caffeine-MC can work with any to-JavaScript compiler. It works with plain JavaScript, [CoffeeScript](http://coffeescript.org/) and [CaffeineScript](https://github.com/shanebdavis/caffeine-script) out of the box. An example below shows how easy it is to adapt to other compilers or transpilers like [Babel](https://babeljs.io/).
 
 ### What is a Meta-Compiler?
 

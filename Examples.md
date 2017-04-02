@@ -9,6 +9,7 @@
 #### coffeescript.caf
 ```coffeescript
 |CoffeeScript
+# "|CoffeeScript" tells CaffeineMC the rest of the file will be compiled in CoffeeScript.
 
 # this is CoffeeScript
 do -> console.log "Hello from CoffeeScript!"

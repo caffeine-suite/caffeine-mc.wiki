@@ -1,3 +1,63 @@
+### Try CaffeineMC Out
+
+* [view source in git](https://github.com/shanebdavis/caffeine-mc/tree/master/examples)
+
+In node:
+
+```javascript
+require('caffeine-mc/register')
+require('caffeine-mc/examples/javascript')
+require('caffeine-mc/examples/coffeescript')
+require('caffeine-mc/examples/custom')
+```
+
+output:
+
+```coffeescript
+> require('caffeine-mc/register')
+Neptune.CaffeineMc
+> require('caffeine-mc/examples/javascript')
+Hello from JavaScript!
+{}
+> require('caffeine-mc/examples/coffeescript')
+Hello from CoffeeScript!
+{}
+> require('caffeine-mc/examples/custom')
+[ 'This',
+  'Converts',
+  'MultiWordWords',
+  'NoMatterWhatTheyLookLike',
+  'To',
+  'UpperCamelCase' ]
+```
+
+#### Try with Babel
+
+Install:
+
+```
+npm install babel-core
+npm install babel-preset-es2015
+```
+
+In node:
+
+```javascript
+require('caffeine-mc/register')
+require('caffeine-mc/examples/babel')
+```
+
+output:
+
+```javascript
+> require('caffeine-mc/register')
+Neptune.CaffeineMc
+> require('caffeine-mc/examples/babel')
+'Hello from ES6 => ES5 curtesy of Babel.'
+```
+
+# Source
+
 #### javascript.caf
 ```javascript
 |JavaScript

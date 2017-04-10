@@ -3,3 +3,4 @@
 * [[Get Started]]
 * [[caf Command Line Tool]]
 * [[Interactive Shell]]
+* [[Examples]]

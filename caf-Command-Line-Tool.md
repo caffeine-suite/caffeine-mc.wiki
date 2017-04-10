@@ -8,4 +8,4 @@ caf --help
 
 ### [[Interactive Shell]] (REPL)
 
-Run `caf` with no arts to start the interactive shell. For details, click the link above.
+Run `caf` with no arguments to start the interactive shell. For details, click the link above.

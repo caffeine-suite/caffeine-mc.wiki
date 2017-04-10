@@ -1,0 +1,3 @@
+# CaffeineMC
+* [[Home]]
+* [[Get Started]]

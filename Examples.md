@@ -31,9 +31,9 @@ Hello from CoffeeScript!
   'UpperCamelCase' ]
 ```
 
-#### Try with Babel
+### BabelJs
 
-Install:
+CaffeineMC doesn't automatically install BabelJs, so before you try this example, install:
 
 ```
 npm install babel-core

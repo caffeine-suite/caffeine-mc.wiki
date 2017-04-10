@@ -1,3 +1,4 @@
 # CaffeineMC
 * [[Home]]
 * [[Get Started]]
+* [[caf Command Line Tool]]

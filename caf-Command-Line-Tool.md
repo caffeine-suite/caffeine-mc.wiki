@@ -1,0 +1,11 @@
+Make sure `node_modules/.bin` is in your path.
+
+Run:
+
+```
+caf --help
+```
+
+### [[Interactive Shell]] (REPL)
+
+Run `caf` with no arts to start the interactive shell. For details, click the link above.

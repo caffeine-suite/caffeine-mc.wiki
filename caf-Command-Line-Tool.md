@@ -12,10 +12,20 @@ Run `caf` with no arguments to start the interactive shell. For details, click t
 
 ### Compiling
 
+One file:
+```
+caf -c myFile.caf
+```
+
+Multiple files:
+```
+caf -c myFolder/*.caf -o myTargetFolder
+```
+
 ### Running `.caf` Files
 
 ```
-caf yourFile.caf
+caf myFile.caf
 ```
 
 ### Creating a Runnable Shell Script (Linux/OSX)

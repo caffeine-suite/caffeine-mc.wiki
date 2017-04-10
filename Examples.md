@@ -1,7 +1,5 @@
 ### Try CaffeineMC Out
 
-* [view source in git](https://github.com/shanebdavis/caffeine-mc/tree/master/examples)
-
 In node:
 
 ```javascript
@@ -57,6 +55,7 @@ Neptune.CaffeineMc
 ```
 
 ### Source
+* [view source in git](https://github.com/shanebdavis/caffeine-mc/tree/master/examples)
 
 #### javascript.caf
 ```javascript

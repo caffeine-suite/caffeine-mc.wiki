@@ -1,5 +1,5 @@
 ![logo](https://raw.githubusercontent.com/wiki/shanebdavis/caffeine-mc/CaffeineMcLogo.png)
-# Caffeinated Language Evolution
+# Caffeinated Language Evolution [![Build Status](https://travis-ci.org/shanebdavis/caffeine-mc.svg?branch=master)](https://travis-ci.org/shanebdavis/caffeine-mc)
 
 With CaffeineMC, any language can change *arbitrarily* without breaking existing code. You can select, configure and extend any to-JavaScript compiler, with arbitrary code, on a per-project or per-file basis.
 

@@ -14,4 +14,8 @@ Run `caf` with no arguments to start the interactive shell. For details, click t
 
 ### Running `.caf` Files
 
+```
+caf yourFile.caf
+```
+
 ### Creating a Runnable Shell Script (Linux/OSX)

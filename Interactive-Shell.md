@@ -10,7 +10,7 @@ CaffeineMC's REPL
 
 * promise-smart output
   - when the promise resolves/rejects, the result is logged to the console
-  - globals: `$lastResolved, $lastRejected and $lastPromise` are set are set appropriately
+  - globals: `$lastResolved, $lastRejected and $lastPromise` are set appropriately
 
 * globals:
   - `$last` is set after every command storing the last result
